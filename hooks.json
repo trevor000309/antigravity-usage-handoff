@@ -1,0 +1,11 @@
+{
+  "usage-handoff": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "python3 ./scripts/usage_guard.py",
+        "timeout": 10
+      }
+    ]
+  }
+}
